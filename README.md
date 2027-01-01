@@ -1,6 +1,7 @@
 # ResumeFit
 
 Compares a resume with a job description. Code calculates the score; the LLM only explains it.
+
 Deployed at : [ResumeFit](https://resumefit-dun.vercel.app/)
 
 ## How it works
