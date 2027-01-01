@@ -36,12 +36,6 @@ npm run dev      # http://localhost:3000
 
 For AI feedback, copy `.env.example` to `.env.local` and set `GEMINI_API_KEY`. Restart the server afterwards. The app works without a key, with scores only.
 
-## Deploy on Vercel (free Hobby plan)
-
-1. Push this folder to a GitHub repository. `.env.local` is ignored by `.gitignore`.
-2. In Vercel, import the repository.
-3. Add the environment variable `GEMINI_API_KEY`, then deploy.
-
 ## Limitations
 
 - Compares words, not meaning. It is not a real applicant tracking system.
